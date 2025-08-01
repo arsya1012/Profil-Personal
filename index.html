@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Arsya</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; background: #fff7f0; color: #333; }
+
+    header {
+      background: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #d35400;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ff7a00;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #d35400;
+    }
+
+    .container {
+ display: flex;
+      flex-wrap: wrap;
+      padding: 40px 20px;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .info, .photo {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .info h1 {
+      font-size: 28px;
+      color: #d35400;
+      margin-bottom: 10px;
+    }
+
+    .info p {
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      background: #ff6a00;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 15px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #e65c00;
+    }
+
+    .photo img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 12px;
+    }
+
+    section {
+      background: #fff;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      color: #ff7a00;
+      margin-bottom: 15px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { flex-direction: column; width: 100%; gap: 10px; margin-top: 10px; }
+      .container { flex-direction: column; text-align: center; }
+      .info, .photo { text-align: center; }
+ }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Portofolio</div>
+    <nav>
+      <a href="#tentang">Tentang Saya</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#project">Project Saya</a>
+    </nav>
+  </header>
+
+  <div class="container" id="tentang">
+    <div class="info">
+      <h1>ARSYA AQILA SUMARDY</h1>
+      <p>Web Designer</p>
+      <p>Saya adalah MahaSiswa
+        <br> dengan semangat tinggi dalam dunia teknologi dan desain web. Menggabungkan kreativitas dan logika adalah kekuatan saya. Saya senang mempelajari hal baru dan siap berkarya secara profesional di dunia digital.</p>
+      <a href="#project" class="btn">Lihat Portofolio</a>
+    </div>
+    <div class="photo">
+      <img src="IMG-20250802-WA0010(1).jpg" alt="Foto Profil" />
+    </div>
+  </div>
+
+  <section id="pengalaman">
+    <h2>Pengalaman Sekolah</h2>
+    <ul>
+      <li>SDN 02 CIPERNA - Lulus 2019</li>
+      <li>SMPN 12 CIREBON - Lulus 2022</li>
+      <li>SMK ISLAMIC CENTRE CIREBON (TKJ) - Lulus 2025</li>
+    </ul>
+  </section>
+
+  <section id="project">
+    <h2>Project Saya</h2>
+    <ul>
+      <li>Desain Portofolio Personal</li>
+      <li>Website Profil Sekolah</li>
+      <li>Membuat Website Sederhana</li>
+    </ul>
+  </section>
+
+</body>
+</html>
